@@ -1,0 +1,7 @@
+print("My first calculator")
+a = int(input("first number: "))
+b = int(input("second number: "))
+print("Сумма:", a + b)
+print("Разность:", a-b)
+print("Произведение:", a * b)
+print("Деление:", a / b)
